@@ -145,11 +145,11 @@ section + section {
 }
 
 .home-image {
-  flex: 0 1 200px;
+  flex: 0 1 500px;
 }
 
 .home-image img {
-  width: 30%;
+  width: 100%;
   aspect-ratio: 415 / 450;
   object-fit: cover;
   border-radius: var(--radius);
